@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetos do João Vitor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+<div class="nav-container">
+  <nav>
+    <div class="logo">
+      <p>João Vitor</p>
+    </div>
+    <div class="navPages">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre o Grupo</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#projetos">Galeria</a>
+      <a href="mailto:">Contato</a>
+    </div>
+    <div class="navRedesSociais">
+      <a href="https://github.com/Joao123-hub/ProjetosJoao" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </nav>
+</div>
+
+<header class="hero" id="inicio">
+  <h1>Projetos <span>do João Vitor</span></h1>
+  <p>Alguns projetos que desenvolvi durante o curso de Informática para Internet, na Etec Antônio Furlan. Clique em um card para conhecer os detalhes de cada trabalho.</p>
+  <div class="repobox" id="repositorio">
+    <div>
+      <strong>Projetos desenvolvidos</strong>
+      <small>Trabalhos escolares e aplicações práticas</small>
+    </div>
+    <a class="btn repo" href="https://github.com/Joao123-hub/ProjetosJoao" target="_blank" rel="noopener noreferrer">Ver repositório</a>
+  </div>
+</header>
+
+<div class="filtros" id="projetos">
+  <button class="on" data-f="todos">Todos</button>
+  <button data-f="web">Web</button>
+  <button data-f="sistemas">Sistemas interativos</button>
+</div>
+
+<main class="lista">
+<article class="proj" data-t="sistemas">
+  <div class="card">
+    <div class="capa"><img src="img/capa-verdao.jpg" alt="Projeto Verdão Quest"></div>
+    <h2>Verdão Quest</h2>
+    <p>Sistema gamificado com missões, pontuação, níveis e acompanhamento do desempenho dos atletas.</p>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    <button class="btn">Ver detalhes</button>
+  </div>
+  <dialog><div class="conteudo">
+    <button class="fechar" aria-label="Fechar">✕</button>
+    <h2>Verdão Quest</h2>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    <div class="cols">
+      <div>
+        <h3>Objetivo</h3>
+        <p>Desenvolver um painel temático do Palmeiras que transforma metas esportivas em missões. O usuário seleciona um atleta e acompanha tarefas por competição, pontos de experiência (XP), nível, progresso e punições disciplinares.</p>
+        <h3>Tecnologias utilizadas</h3>
+        <p>HTML para estruturar login e painel; CSS para o tema escuro em verde e os componentes; JavaScript para selecionar atletas, filtrar missões, validar ações e atualizar o progresso.</p>
+      </div>
+      <div>
+        <h3>Imagens do projeto</h3>
+        <div class="prints uma">
+          <img src="img/capa-verdao.jpg" alt="Identidade visual do Verdão Quest">
+          <img src="img/logo-palmeiras.webp" alt="Escudo do Palmeiras utilizado como referência visual">
+        </div>
+      </div>
+    </div>
+    <details>
+      <summary>Descrição da experiência</summary>
+      <h4>O que aprendi?</h4>
+      <p>A organizar informações em objetos JavaScript, trabalhar com eventos, filtros e atualização de elementos da página, além de estruturar uma interface com diferentes áreas de informação.</p>
+      <h4>Quais dificuldades apareceram?</h4>
+      <p>Organizar várias missões por atleta e campeonato e manter os dados e indicadores do painel sincronizados.</p>
+      <h4>Como o projeto foi estruturado?</h4>
+      <p>As informações dos atletas e missões foram agrupadas em um banco de dados no JavaScript, enquanto o HTML fornece as áreas do painel e o CSS define a identidade visual.</p>
+    </details>
+  </div></dialog>
+</article>
+
+<article class="proj" data-t="web">
+  <div class="card">
+    <div class="capa"><img src="img/capa-mancha.jpg" alt="Site Dia de Jogo no Allianz Parque"></div>
+    <h2>Dia de Jogo — Mancha Verde</h2>
+    <p>Site de divulgação de evento com contador regressivo, detalhes do estádio, galeria e contato.</p>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    <button class="btn">Ver detalhes</button>
+  </div>
+  <dialog><div class="conteudo">
+    <button class="fechar" aria-label="Fechar">✕</button>
+    <h2>Dia de Jogo — Mancha Verde</h2>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    <div class="cols">
+      <div>
+        <h3>Objetivo</h3>
+        <p>Criar um site para divulgar um evento no Allianz Parque, com uma página inicial chamada “Dia de Jogo”, contador regressivo, informações sobre o evento, fotos do estádio e uma página de contato.</p>
+        <h3>Tecnologias utilizadas</h3>
+        <p>HTML para as páginas inicial, detalhes e contato; CSS para o visual escuro com tons de verde; JavaScript para calcular e atualizar a contagem regressiva e validar o formulário de contato.</p>
+      </div>
+      <div>
+        <h3>Imagens do projeto</h3>
+        <div class="prints">
+          <img src="img/estadio1.webp" alt="Vista noturna do Allianz Parque">
+          <img src="img/estadio2.webp" alt="Interior do Allianz Parque">
+          <img src="img/logo-mancha.webp" alt="Logo utilizada no projeto">
+        </div>
+      </div>
+    </div>
+    <details>
+      <summary>Descrição da experiência</summary>
+      <h4>O que aprendi?</h4>
+      <p>A dividir um site em páginas conectadas, trabalhar com imagens e aplicar JavaScript para atualizar informações com base na data e no horário.</p>
+      <h4>Quais dificuldades apareceram?</h4>
+      <p>Manter a identidade visual nas páginas e fazer o contador exibir corretamente dias, horas, minutos e segundos.</p>
+      <h4>Como o projeto foi estruturado?</h4>
+      <p>As páginas compartilham uma folha de estilos, enquanto scripts específicos cuidam do contador e dos formulários.</p>
+    </details>
+  </div></dialog>
+</article>
+
+<article class="proj" data-t="web">
+  <div class="card">
+    <div class="capa"><img src="img/capa-loja.jpg" alt="Loja Oficial Palmeiras"></div>
+    <h2>Loja Oficial Palmeiras</h2>
+    <p>Modelo de loja virtual com identidade visual, catálogo de produtos e formulário de cadastro.</p>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    <button class="btn">Ver detalhes</button>
+  </div>
+  <dialog><div class="conteudo">
+    <button class="fechar" aria-label="Fechar">✕</button>
+    <h2>Loja Oficial Palmeiras</h2>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    <div class="cols largo">
+      <div>
+        <h3>Objetivo</h3>
+        <p>Desenvolver a estrutura de uma loja virtual temática do Palmeiras, com páginas de início, sobre a empresa, produtos, cadastro e contato. O projeto apresenta produtos, preços, informações da marca e formulários.</p>
+        <h3>Tecnologias utilizadas</h3>
+        <p>HTML para criar as páginas e formulários; CSS para a identidade visual em verde, branco e dourado e para organizar os cards de produtos; JavaScript para validar o cadastro e tratar o envio da mensagem de contato.</p>
+      </div>
+      <div>
+        <h3>Imagens do projeto</h3>
+        <div class="prints altas">
+          <img src="img/capa-loja.jpg" alt="Capa da Loja Oficial Palmeiras">
+          <img src="img/logo-palmeiras.webp" alt="Escudo do Palmeiras">
+          <img src="img/estadio2.webp" alt="Estádio utilizado como referência visual">
+        </div>
+      </div>
+    </div>
+    <details>
+      <summary>Descrição da experiência</summary>
+      <h4>O que aprendi?</h4>
+      <p>A criar páginas que compartilham a mesma identidade visual, montar uma grade de produtos e validar campos de formulários usando JavaScript.</p>
+      <h4>Quais dificuldades apareceram?</h4>
+      <p>Manter a navegação consistente entre as páginas e verificar campos como nome, e-mail, senha, confirmação de senha e idade.</p>
+      <h4>Como o projeto foi estruturado?</h4>
+      <p>As páginas utilizam uma folha de estilos compartilhada e o JavaScript verifica os dados do cadastro e do formulário de contato.</p>
+    </details>
+  </div></dialog>
+</article>
+
+<article class="proj" data-t="sistemas">
+  <div class="card">
+    <div class="capa"><img src="img/capa-poligrafo.jpg" alt="Sistema de Teste do Polígrafo"></div>
+    <h2>Sistema de Teste do Polígrafo</h2>
+    <p>Questionário interativo com dez perguntas e resultado calculado conforme as respostas.</p>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    <button class="btn">Ver detalhes</button>
+  </div>
+  <dialog><div class="conteudo">
+    <button class="fechar" aria-label="Fechar">✕</button>
+    <h2>Sistema de Teste do Polígrafo</h2>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    <div class="cols">
+      <div>
+        <h3>Objetivo</h3>
+        <p>Criar um questionário temático de investigação com dez perguntas de “Sim” ou “Não”. Ao finalizar, o sistema conta as respostas “Sim” e apresenta uma classificação e uma mensagem conforme a quantidade.</p>
+        <h3>Tecnologias utilizadas</h3>
+        <p>HTML para as perguntas e opções de resposta; CSS para o visual; JavaScript para verificar se todas as perguntas foram respondidas, contar as respostas e exibir o resultado.</p>
+      </div>
+      <div>
+        <h3>Imagens do projeto</h3>
+        <div class="prints uma">
+          <img src="img/capa-poligrafo.jpg" alt="Capa do Sistema de Teste do Polígrafo">
+        </div>
+      </div>
+    </div>
+    <details>
+      <summary>Descrição da experiência</summary>
+      <h4>O que aprendi?</h4>
+      <p>A usar laços de repetição, condições if/else, seletores do DOM e eventos para transformar as respostas do usuário em um resultado exibido na página.</p>
+      <h4>Quais dificuldades apareceram?</h4>
+      <p>Garantir que todas as dez perguntas fossem respondidas e definir corretamente as faixas de classificação.</p>
+      <h4>Como o projeto foi estruturado?</h4>
+      <p>O JavaScript percorre as perguntas, interrompe o cálculo se houver alguma resposta faltando e depois atualiza os campos de resultado na tela.</p>
+    </details>
+  </div></dialog>
+</article>
+</main>
+
+<section class="hero" id="sobre">
+  <h2>Sobre mim</h2>
+  <p>João Vitor de Oliveira · 2º ano de Informática para Internet · Etec Antônio Furlan, Barueri.</p>
+</section>
+
+<footer class="rodape">
+  <p>Estes são alguns dos projetos desenvolvidos durante minha formação.</p>
+  <p class="autora">João Vitor de Oliveira · Informática para Internet · Etec Antônio Furlan</p>
+</footer>
+
+<dialog class="zoom" id="zoom">
+  <button class="zfechar" aria-label="Fechar">✕</button>
+  <img alt="">
+</dialog>
+<script src="js/script.js"></script>
+</body>
+</html>
